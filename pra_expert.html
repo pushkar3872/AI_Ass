@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Implementing the Expert system:</title>
+</head>
+<body>
+
+    <h1>IT Help Desk System:</h1>
+    <div id ="app"></div>
+
+    <script>
+
+        let app = document.getElementById('app');
+
+        // write the all the functions here
+
+
+        function showMenu()
+        {
+            
+            app.innerHTML =
+            `
+            <h1>select the problem:</h1>
+
+            <button> InternetIssue</button>
+            <button> Slow CPU working </button>
+            <button> Wifi Issue </button>
+            <button> Computer not started </button>
+
+            `;
+        }
+
+
+
+
+
+        showMenu();
+
+    </script>
+</body>
+</html>

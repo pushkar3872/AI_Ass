@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot System</title>
+</head>
+
+
+
+
+
+<body>
+    <h1 style = "text-align:center"> AI Assistance</h1>
+
+    <div id ="chat-container">
+
+        <p> Ask me  questions:</p>
+    </div>
+
+    <div >
+        <p id = "box">I am bot</p>
+        <input type="text" id="inputField">
+        <button onclick="sendMessage()">ASK</button>
+    </div>
+
+    <script>
+
+
+
+    function sendMessage()
+    {
+        let box = document.getElementById("box");
+        
+
+        let inputField = document.getElementById("inputField");
+
+        let text = inputField.value;
+
+        inputField.value = "";
+
+
+        let reply = getResponse(text);
+
+
+        box.innerHTML += `<p><b> YOU:</b> </p>` + text;
+
+
+        box.innerHTML +=   `<p><b> BOT:</b> </p>` + reply;
+
+    }
+
+    function getResponse(input)
+    {
+        input = input.toLowerCase();
+
+        if(input =="hi")
+         {
+            return `<p> hello i am bot</p>`;
+         }
+
+         if(input == "hello")
+         {
+             return `<p> hello i am bot</p>`;
+         }
+
+
+         return "didnt understand the msg";
+    }
+
+
+    </script>
+</body>
+</html>
